@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Consulta de Dados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Consulta de Membros</h2>
+        <div class="search-box">
+            <input type="text" id="cpfInput" placeholder="Digite o CPF...">
+            <button onclick="buscar()">Consultar</button>
+        </div>
+        <div id="resultado" class="result-card">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

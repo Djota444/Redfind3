@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataSearch - Consulta de CPF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DataSearch</div>
+        <div class="nav-buttons">
+            <a href="login.html" class="btn-login">Fazer Login</a>
+            <a href="cadastro.html" class="btn-register">Criar Conta</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Consulte dados com rapidez e precisão</h1>
+            <p>Acesse nossa base de dados atualizada de CPFs de forma segura e em conformidade com a legislação.</p>
+            <a href="#precos" class="btn-cta">Ver Planos</a>
+        </div>
+    </header>
+
+    <section id="precos" class="pricing-section">
+        <h2>Escolha o plano ideal para você</h2>
+        <div class="pricing-container">
+            
+            <div class="card">
+                <h3>Básico</h3>
+                <div class="price">R$ 0<span>/mês</span></div>
+                <p>Para consultas esporádicas</p>
+                <ul class="features">
+                    <li>✔ 5 consultas por dia</li>
+                    <li>✔ Acesso via Web</li>
+                    <li>✖ Suporte prioritário</li>
+                    <li>✖ API de integração</li>
+                </ul>
+                <button onclick="window.location.href='cadastro.html'">Começar Grátis</button>
+            </div>
+
+            <div class="card destaque">
+                <div class="badge">Mais Popular</div>
+                <h3>Profissional</h3>
+                <div class="price">R$ 49,90<span>/mês</span></div>
+                <p>Para quem precisa de volume</p>
+                <ul class="features">
+                    <li>✔ 500 consultas por dia</li>
+                    <li>✔ Acesso via Web</li>
+                    <li>✔ Exportação em Excel</li>
+                    <li>✖ API de integração</li>
+                </ul>
+                <button class="btn-destaque" onclick="window.location.href='cadastro.html'">Assinar Agora</button>
+            </div>
+
+            <div class="card">
+                <h3>Empresarial</h3>
+                <div class="price">R$ 199,90<span>/mês</span></div>
+                <p>Para grandes empresas</p>
+                <ul class="features">
+                    <li>✔ Consultas Ilimitadas</li>
+                    <li>✔ Múltiplos usuários</li>
+                    <li>✔ Exportação em Excel</li>
+                    <li>✔ API Completa</li>
+                </ul>
+                <button onclick="window.location.href='cadastro.html'">Falar com Vendas</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 DataSearch. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
